@@ -50,3 +50,9 @@ You can also reference the package directly without the overlay:
 ```nix
 qemu-cheri.packages.${system}.qemu-cheri-riscv64-purecap
 ```
+
+## Licensing
+
+This repository's own source files (Nix expressions, docs, and glue code) are licensed under MIT; see `LICENSE`.
+
+The packaged upstream software is [CTSRD-CHERI/qemu](https://github.com/CTSRD-CHERI/qemu), which is GPL-2.0-or-later. The derivation metadata reflects this via `meta.license = lib.licenses.gpl2Plus`.
